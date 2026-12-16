@@ -17,14 +17,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/anilbehal/Student-management-System-kargil-dcpd.git"
+    "url": "git+https://github.com/Ridhima-Gulati/Student-management-System.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/anilbehal/Student-management-System-kargil-dcpd/issues"
+    "url": "https://github.com/Ridhima-Gulati/Student-management-System/issues"
   },
-  "homepage": "https://github.com/anilbehal/Student-management-System-kargil-dcpd#readme"
+  "homepage": "https://github.com/Ridhima-Gulati/Student-management-System#readme"
 }
